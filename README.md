@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=adil162006"><img src="https://www.gitskins.com/api/section/hero?username=adil162006&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178789527%3Fu%3Da9a25969f40d30fe8e8cc080c181f2ceac1b02d4%26v%3D4" alt="adil162006 hero visual" /></a>
 </p>
 
-<p align="center"><b>Mohd Adil Shaikh</b> · Frontend or full-stack engineer<br/><sub>Adzeeny — Backend Developer (July 2026 – September 2026)
+<p align="center"><b>Mohd Adil Shaikh</b> · full-stack ai engineer<br/><sub>Adzeeny — Backend Developer (July 2026 – September 2026)
 Seashore Enterprises — Freelance Full-Stack Developer (April 2026 – May 2026)
 Student Chapter, VESIT — IEEE VESIT — SE Co-ordinator (2025 – 2026)</sub></p>
 
