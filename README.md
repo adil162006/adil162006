@@ -16,12 +16,11 @@ Student Chapter, VESIT — IEEE VESIT — SE Co-ordinator (2025 – 2026)</sub><
   <img src="https://www.gitskins.com/api/section/projects?username=adil162006&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178789527%3Fu%3Da9a25969f40d30fe8e8cc080c181f2ceac1b02d4%26v%3D4" alt="adil162006 projects visual" />
 </p>
 
-- [cal-ai](https://github.com/adil162006/cal-ai) · ★ 1
-- [triply-ai](https://github.com/adil162006/triply-ai) · ★ 1
-- [north-wind-store](https://github.com/adil162006/north-wind-store) · ★ 1
-- [opshub-ps3-3](https://github.com/adil162006/opshub-ps3-3) · ★ 1
 - [multi-agent-ai-interview-platform](https://github.com/adil162006/multi-agent-ai-interview-platform) · ★ 1
 - [browser-automation-app](https://github.com/adil162006/browser-automation-app) · ★ 1
+- [cal-ai](https://github.com/adil162006/cal-ai) · ★ 1
+- [triply-ai](https://github.com/adil162006/triply-ai) · ★ 1
+- [AI-SAAS-WORKSPACE](https://github.com/adil162006/AI-Sass-Workspace) · ★ 1
 
 </details>
 
